@@ -517,4 +517,5 @@
     <string name="pref_clear_logs_title">Purgar Bitácoras</string>
     <string name="logs_cleared">Bitácoras locales purgadas</string>
     <string name="community_info_description">Esta pantalla muestra las propuestas pendientes de la comunidad de LibreFind. Cualquiera puede proponer una nueva alternativa de software libre o denunciar una aplicación propietaria. Las propuestas son revisadas por los administradores y la comunidad mediante votos positivos y negativos antes de ser añadidas a la base de datos.</string>
+    <string name="settings_codeberg_issues">Incidencia Codeberg</string>
 </resources>
