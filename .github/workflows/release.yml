@@ -150,3 +150,11 @@ jobs:
           fi
 
           gh release upload "$TAG" "librefind-${TAG}-release.apk" --clobber
+
+  mirror-codeberg:
+    name: Mirror Release to Codeberg
+    needs: build-and-release
+    uses: ./.github/workflows/mirror-codeberg.yml
+    with:
+      tag_name: ${{ github.ref_name }}
+    secrets: inherit
