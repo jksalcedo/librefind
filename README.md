@@ -13,13 +13,13 @@
     <img src="https://img.shields.io/badge/Platform-Android-brightgreen?logo=android" alt="Android Platform">
   </a>
   <img src="https://img.shields.io/badge/API-24%2B-3DDC84?logo=android&color=blue" alt="Minimum SDK">
-  <img alt="GitHub Release" src="https://img.shields.io/github/v/release/jksalcedo/librefind?include_prereleases&logo=github&label=Release&color=blue">
-  <img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/jksalcedo/librefind/total?label=APK%20Downloads&color=brightgreen">
-  <img alt="GitHub License" src="https://img.shields.io/github/license/jksalcedo/librefind?logo=MIT&label=License&color=blue">
-  <a href="https://github.com/jksalcedo/librefind/actions/workflows/codeql.yml">
-    <img src="https://github.com/jksalcedo/librefind/actions/workflows/codeql.yml/badge.svg" alt="CodeQL Advanced">
+  <img alt="GitHub Release" src="https://img.shields.io/github/v/release/librefind/librefind?include_prereleases&logo=github&label=Release&color=blue">
+  <img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/librefind/librefind/total?label=APK%20Downloads&color=brightgreen">
+  <img alt="GitHub License" src="https://img.shields.io/github/license/librefind/librefind?logo=MIT&label=License&color=blue">
+  <a href="https://github.com/librefind/librefind/actions/workflows/codeql.yml">
+    <img src="https://github.com/librefind/librefind/actions/workflows/codeql.yml/badge.svg" alt="CodeQL Advanced">
   </a>
-  <img src="https://img.shields.io/github/last-commit/jksalcedo/librefind?color=blue" alt="Last Commit">
+  <img src="https://img.shields.io/github/last-commit/librefind/librefind?color=blue" alt="Last Commit">
 </h4>
 
 <p align="center">
@@ -33,13 +33,13 @@
     width="160">
 </a>
 
-  <a href="https://github.com/jksalcedo/librefind/releases">
+  <a href="https://github.com/librefind/librefind/releases">
   <img src="https://github.com/SilentCoderHere/aihub/blob/main/fastlane/metadata/android/en-US/images/badge_github.png" width="160" alt="Get it on GitHub">
   </a>
 
   <br>
 
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/jksalcedo/librefind">
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/librefind/librefind">
     <img alt="Get it on Obtainium" src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" width="140">
   </a>
 
@@ -155,7 +155,7 @@ Every single contribution counts.
 
 > [!TIP]
 > If possible, we kindly encourage opening issues and pull requests on
-> our [Codeberg repository](https://codeberg.org/jksalcedo/librefind).
+> our [Codeberg repository](https://codeberg.org/librefind/librefind).
 
 ---
 
@@ -176,7 +176,7 @@ make alternative discovery accessible to everyone.
 
 ## Star History
 
-[![Star History Chart](https://star-history.dera.page/svg?repos=jksalcedo/librefind&type=date&legend=top-left&theme=dark)](https://star-history.dera.page/#jksalcedo/librefind&type=date&legend=top-left&theme=dark)
+[![Star History Chart](https://star-history.dera.page/svg?repos=librefind/librefind&type=date&legend=top-left&theme=dark)](https://star-history.dera.page/#librefind/librefind&type=date&legend=top-left&theme=dark)
 
 ## License
 

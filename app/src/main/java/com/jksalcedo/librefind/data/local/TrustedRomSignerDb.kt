@@ -65,7 +65,7 @@ class TrustedRomSignerDb(
 
     suspend fun refreshFeed() {
         try {
-            val url = "https://raw.githubusercontent.com/jksalcedo/librefind/dev/signers.json"
+            val url = "https://raw.githubusercontent.com/librefind/librefind/dev/signers.json"
             val currentEtag = dataStore.getEtag()
             val response = apiService.getSignerFeed(url, currentEtag)
 

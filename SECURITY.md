@@ -15,7 +15,8 @@ If you believe you have found a security vulnerability in LibreFind, please repo
 
 Instead, report it using one of the following methods:
 * **Email:** jksalcedo_dev@disroot.org
-* **GitHub Private Reporting:** If you maintain a mirror on GitHub, you can report it via [private vulnerability reporting](https://github.com/jksalcedo/librefind/security/advisories/new).
+* **GitHub Private Reporting:** If you maintain a mirror on GitHub, you can report it
+  via [private vulnerability reporting](https://github.com/librefind/librefind/security/advisories/new).
 
 Please include as much of the information listed below as you can to help resolve the issue:
 * The type of issue (e.g., access control evasion, insecure local storage, SQL injection)

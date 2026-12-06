@@ -541,12 +541,12 @@ fun SettingsContent(
                 HorizontalDivider(modifier = Modifier.padding(horizontal = 20.dp))
                 PreferenceItem(
                     title = stringResource(R.string.settings_github_issues),
-                    onClick = { onOpenUri("https://codeberg.org/jksalcedo/librefind/issues") }
+                    onClick = { onOpenUri("https://codeberg.org/librefind/librefind/issues") }
                 )
                 HorizontalDivider(modifier = Modifier.padding(horizontal = 20.dp))
                 PreferenceItem(
                     title = stringResource(R.string.settings_github_issues),
-                    onClick = { onOpenUri("https://github.com/jksalcedo/librefind/issues") }
+                    onClick = { onOpenUri("https://github.com/librefind/librefind/issues") }
                 )
                 HorizontalDivider(modifier = Modifier.padding(horizontal = 20.dp))
                 PreferenceItem(
@@ -607,7 +607,7 @@ fun SettingsContent(
                 HorizontalDivider(modifier = Modifier.padding(horizontal = 20.dp))
                 PreferenceItem(
                     title = stringResource(R.string.settings_view_github),
-                    onClick = { onOpenUri("https://github.com/jksalcedo/librefind") }
+                    onClick = { onOpenUri("https://github.com/librefind/librefind") }
                 )
                 HorizontalDivider(modifier = Modifier.padding(horizontal = 20.dp))
                 PreferenceItem(

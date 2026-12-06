@@ -71,7 +71,7 @@ jobs:
           
           # Create the release on LibreFind's Codeberg repo
           tea release create \
-            --repo jksalcedo/librefind \
+            --repo librefind/librefind \
             --tag "$TAG" \
             --title "$TAG" \
             --note "$RELEASE_NOTES" \

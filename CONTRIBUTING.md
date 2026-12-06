@@ -8,8 +8,8 @@ code contributions.
 
 > [!TIP]
 > If possible, we kindly encourage opening issues and pull requests on our
-> [Codeberg repository](https://codeberg.org/jksalcedo/librefind). The
-> [GitHub repository](https://github.com/jksalcedo/librefind) is a mirror.
+> [Codeberg repository](https://codeberg.org/librefind/librefind). The
+> [GitHub repository](https://github.com/librefind/librefind) is a mirror.
 
 ## Ways to Contribute
 
@@ -85,8 +85,8 @@ Help make LibreFind accessible to more users by translating it into your languag
 
 ## 3. Report Bugs and Request Features
 
-Open an issue on [Codeberg](https://codeberg.org/jksalcedo/librefind/issues) (preferred) or
-[GitHub](https://github.com/jksalcedo/librefind/issues).
+Open an issue on [Codeberg](https://codeberg.org/librefind/librefind/issues) (preferred) or
+[GitHub](https://github.com/librefind/librefind/issues).
 
 Before opening an issue:
 
