@@ -46,7 +46,7 @@
     <string name="app_info_label_description">Description</string>
     <string name="app_info_label_license">Lisans</string>
     <string name="app_info_unknown">Bilinmeyen</string>
-    <string name="app_name">LibreFind</string>
+    <string name="app_name" translatable="false">LibreFind</string>
     <string name="auth_already_have_account">Zaten Hesabın var mı? Giriş Yap</string>
     <string name="auth_check_email_message">E-posta adresinize bir doğrulama bağlantısı gönderdik. Lütfen giriş yapmadan önce e-postanızı doğrulayın.</string>
     <string name="auth_check_email_title">E-Postanı kontrol et</string>
@@ -515,4 +515,8 @@
     <string name="logs_reset_default">Konumu sıfırla</string>
     <string name="pref_clear_logs_title">Günlükleri Temizle</string>
     <string name="logs_cleared">Yerel kayıtlar temizlendi</string>
+    <string name="privacy_view_online"></string>
+    <string name="settings_web_community"></string>
+    <string name="settings_codeberg_issues"></string>
+    <string name="settings_web_community_desc"></string>
 </resources>
