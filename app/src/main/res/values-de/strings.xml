@@ -46,7 +46,7 @@ m    <string name="action_reject">Ablehnen</string>
     <string name="app_info_label_description">Beschreibung</string>
     <string name="app_info_label_license">Lizenz</string>
     <string name="app_info_unknown">Unbekannt</string>
-    <string name="app_name">LibreFind</string>
+    <string name="app_name" translatable="false">LibreFind</string>
     <string name="auth_already_have_account">Du hast bereits einen Account? Anmelden</string>
     <string name="auth_check_email_message">Wir haben dir einen Verifizierungslink an deine E-Mail-Adresse gesendet. Bitte prüfe deine E-Mail bevor du dich anmeldest.</string>
     <string name="auth_check_email_title">Prüfe deine E-Mail</string>
@@ -515,4 +515,8 @@ m    <string name="action_reject">Ablehnen</string>
     <string name="pref_clear_logs_title">Protokolle löschen</string>
     <string name="logs_cleared">Lokale Protokolle gelöscht</string>
     <string name="signing_key_title">Signaturschlüssel übermitteln</string>
+    <string name="privacy_view_online"></string>
+    <string name="settings_web_community"></string>
+    <string name="settings_codeberg_issues"></string>
+    <string name="settings_web_community_desc"></string>
 </resources>
