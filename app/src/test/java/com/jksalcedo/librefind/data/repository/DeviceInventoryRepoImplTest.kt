@@ -18,6 +18,7 @@ import io.mockk.mockkStatic
 import io.mockk.unmockkStatic
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.flow.last
 import kotlinx.coroutines.test.runTest
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -117,6 +118,31 @@ class DeviceInventoryRepoImplTest {
         assertEquals(1, result.size)
         assertEquals(AppStatus.PROP, result[0].status)
     }
+
+    @Test
+    fun `scanAndClassify upgrades installer-based proprietary to FOSS when remote solution exists`() =
+        runTest {
+            // Arrange: FOSS apps distributed on Play Store are installed by a
+            // proprietary installer but are still present in the solutions table.
+            val pkg = mockk<PackageInfo> {
+                packageName = "com.test.foss.from.play"
+                applicationInfo = mockk {
+                    flags = 0
+                    icon = 0
+                }
+            }
+            coEvery { localSource.getRawApps() } returns listOf(pkg)
+            every { localSource.getLabelFromInfo(any()) } returns "FOSS from Play"
+            every { localSource.getInstaller(any()) } returns "com.android.vending"
+            coEvery { appRepository.areSolutions(any()) } returns setOf("com.test.foss.from.play")
+
+            // Act: collect the re-emitted result after the remote lookup.
+            val result = repo.scanAndClassify().last()
+
+            // Assert
+            assertEquals(1, result.size)
+            assertEquals(AppStatus.FOSS, result[0].status)
+        }
 
     @Test
     fun `scanAndClassify respects reclassification`() = runTest {

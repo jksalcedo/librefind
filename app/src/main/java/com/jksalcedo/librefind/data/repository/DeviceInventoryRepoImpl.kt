@@ -157,11 +157,23 @@ class DeviceInventoryRepoImpl(
                 emptySet()
             }
 
+            // Also check apps that the local heuristics classified as PROP/PENDING.
+            // Installer package names are not license evidence: FOSS apps are often
+            // installed from Play Store/Aurora Store, and a stale local catalog would
+            // otherwise leave them flagged as proprietary without consulting the
+            // remote solutions table.
+            val packagesNeedingSolutionCheck = initialResult
+                .filter {
+                    it.status == AppStatus.UNKN ||
+                            it.status == AppStatus.PROP ||
+                            it.status == AppStatus.PENDING
+                }
+                .map { it.packageName }
             val unclassifiedPackages =
                 initialResult.filter { it.status == AppStatus.UNKN }.map { it.packageName }
-            val directSolutions = if (unclassifiedPackages.isNotEmpty()) {
+            val directSolutions = if (packagesNeedingSolutionCheck.isNotEmpty()) {
                 try {
-                    appRepository.areSolutions(unclassifiedPackages)
+                    appRepository.areSolutions(packagesNeedingSolutionCheck)
                 } catch (_: Exception) {
                     emptySet()
                 }
@@ -210,11 +222,20 @@ class DeviceInventoryRepoImpl(
                 emptySet()
             }
 
+            // See the refresh path above: installer-based PROP results must still be
+            // checked against the remote solutions table.
+            val packagesNeedingSolutionCheck = initialResult
+                .filter {
+                    it.status == AppStatus.UNKN ||
+                            it.status == AppStatus.PROP ||
+                            it.status == AppStatus.PENDING
+                }
+                .map { it.packageName }
             val unclassifiedPackages =
                 initialResult.filter { it.status == AppStatus.UNKN }.map { it.packageName }
-            val directSolutions = if (unclassifiedPackages.isNotEmpty()) {
+            val directSolutions = if (packagesNeedingSolutionCheck.isNotEmpty()) {
                 try {
-                    appRepository.areSolutions(unclassifiedPackages)
+                    appRepository.areSolutions(packagesNeedingSolutionCheck)
                 } catch (_: Exception) {
                     emptySet()
                 }
