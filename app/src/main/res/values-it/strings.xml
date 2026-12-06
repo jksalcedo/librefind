@@ -160,7 +160,7 @@
     <string name="privacy_bullet_community">Funzioni della community: per prevenire la manipolazione dei voti (spam) sulle raccomandazioni delle app.</string>
     <string name="privacy_bullet_deletion">Eliminazione: hai il diritto di eliminare il tuo profilo in qualsiasi momento. Puoi richiedere l\'eliminazione dei dati contattandoci oppure tramite l\'opzione \"Elimina profilo\" nelle impostazioni. Ad eliminazione completata, tutti i dati associati al profilo verranno rimossi dai nostri server.</string>
     <string name="privacy_bullet_device_id">ID dispositivo: un identificatore univoco generato casualmente (UUID) e memorizzato localmente sul tuo dispositivo. Permette di sincronizzare le tue preferenze senza tracciare la tua vera identità.</string>
-    <string name="privacy_bullet_email">E-mail: jks.create@gmail.com</string>
+    <string name="privacy_bullet_email">E-mail: support@librefind.net</string>
     <string name="privacy_bullet_improve_service">Migliorare il Nostro Servizio: le tue proposte aiutano ad identificare app proprietarie che necessitano di alternative FOSS.</string>
     <string name="privacy_bullet_password">Password: convertita in hash in maniera secura dal nostro provider di autenticazione. Non abbiamo mai accesso alla tua password in chiaro.</string>
     <string name="privacy_bullet_provide_service">Fornire il Servizio: calcolando il tuo \"Punteggio di Indipendenza\" e sincronizzando le tue preferenze fra i dispositivi.</string>

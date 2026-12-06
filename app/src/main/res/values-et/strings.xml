@@ -160,7 +160,7 @@
     <string name="privacy_bullet_community">Kogukonna funktsioonid: Hääletuse manipuleerimise vältimiseks (spämm) soovitatud rakenduste puhul.</string>
     <string name="privacy_bullet_deletion">Kustutamine: Teil on õigus oma konto igal ajal kustutada. Andmete kustutamist saate taotleda, võttes meiega ühendust või kasutades rakenduse seadete menüüs valikut „Konto kustutamine”. Kustutamise järel eemaldatakse kõik seotud kontodega seotud andmed meie serveritest.</string>
     <string name="privacy_bullet_device_id">Seadme ID: juhuslikult genereeritud unikaalne identifikaator (UUID), mis salvestatakse kohalikult teie seadmesse. See võimaldab meil sünkroniseerida teie eelistusi, jälgimata teie tegelikku identiteedi.</string>
-    <string name="privacy_bullet_email">E-posti teel: jks.create@gmail.com</string>
+    <string name="privacy_bullet_email">E-posti teel: support@librefind.net</string>
     <string name="privacy_bullet_improve_service">Meie teenuse parandamiseks: Sinu saadetud teave aitab meil tuvastada suletud lähtekoodiga rakendusi, mis vajavad vaba ja avatud lähtekoodiga alternatiive.</string>
     <string name="privacy_bullet_password">Parool: Meie autentimisteenuse pakkuja poolt turvaliselt krüpteeritud. Meil pole kunagi juurdepääsu teie paroolile tavatekstina.</string>
     <string name="privacy_bullet_provide_service">Teenuse osutamine: teie „suveräänsuse skoori” arvutamine ja teie eelistuste sünkroonimine eri seadmete vahel.</string>

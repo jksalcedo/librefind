@@ -160,7 +160,7 @@
     <string name="privacy_bullet_community">Funkcje społecznościowe: w celu zapobiegania manipulowaniu głosami (spamowi) przy rekomendacjach aplikacji.</string>
     <string name="privacy_bullet_deletion">Usuwanie: Masz prawo w każdej chwili usunąć swoje konto. Możesz zgłosić żądanie usunięcia danych, kontaktując się z nami lub korzystając z opcji „Usuń konto” w ustawieniach aplikacji. Po usunięciu wszystkie powiązane dane konta zostaną usunięte z naszych serwerów.</string>
     <string name="privacy_bullet_device_id">Identyfikator urządzenia: losowo wygenerowany, unikalny identyfikator (UUID) przechowywany lokalnie na twoim urządzeniu. Pozwala nam synchronizować twoje preferencje bez śledzenia twojej prawdziwej tożsamości.</string>
-    <string name="privacy_bullet_email">Przez e-mail: jks.create@gmail.com</string>
+    <string name="privacy_bullet_email">Przez e-mail: support@librefind.net</string>
     <string name="privacy_bullet_improve_service">W celu ulepszania naszej usługi: Twoje zgłoszenia pomagają nam identyfikować aplikacje własnościowe, które potrzebują alternatyw FOSS.</string>
     <string name="privacy_bullet_password">Hasło: Bezpiecznie haszowane przez naszego dostawcę uwierzytelniania. Nigdy nie mamy dostępu do hasła w postaci jawnej.</string>
     <string name="privacy_bullet_provide_service">W celu świadczenia usługi: obliczania Twojego „wyniku suwerenności” oraz synchronizowania Twoich preferencji między urządzeniami.</string>

@@ -159,7 +159,7 @@
     <string name="privacy_bullet_community">社区功能：为防止应用推荐中的投票操纵（垃圾信息）。</string>
     <string name="privacy_bullet_deletion">删除：您有权随时删除您的账号。您可以通过联系我们或在应用设置中使用“删除账号”选项来请求删除数据。删除后，所有相关的账号数据将从我们的服务器中移除。</string>
     <string name="privacy_bullet_device_id">设备 ID：一个随机生成的唯一标识符（UUID），仅存储在您的设备本地。这使我们能够在无需追踪您真实身份的情况下同步您的偏好。</string>
-    <string name="privacy_bullet_email">电子邮件：jks.create@gmail.com</string>
+    <string name="privacy_bullet_email">电子邮件：support@librefind.net</string>
     <string name="privacy_bullet_improve_service">改进服务：您的提交有助于我们识别需要 FOSS 替代方案的专有应用。</string>
     <string name="privacy_bullet_password">密码：由我们的认证提供商安全哈希处理。我们绝无权限访问您的明文密码。</string>
     <string name="privacy_bullet_provide_service">提供服务：计算您的\"自主性评分\"并在不同设备间同步您的偏好。</string>

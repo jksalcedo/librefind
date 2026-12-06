@@ -2,6 +2,9 @@
 
 **Last updated:** February 10, 2026
 
+The canonical version of this policy is available at
+[https://librefind.net/privacy](https://librefind.net/privacy).
+
 This Privacy Policy describes how LibreFind ("we", "us", or "our") collects, uses, and discloses
 your information when you use our mobile application (the "Service").
 
@@ -87,4 +90,4 @@ periodically for any changes.
 
 If you have any questions about this Privacy Policy, please contact us:
 
-* **By email:** jks.create@gmail.com
+* **By email:** support@librefind.net

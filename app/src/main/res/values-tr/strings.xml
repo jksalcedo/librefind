@@ -160,7 +160,7 @@
     <string name="privacy_bullet_community">Topluluk Özellikleri: Uygulama önerilerinde oy manipülasyonunu (spam) önlemek için.</string>
     <string name="privacy_bullet_deletion">Silme: Hesabınızı istediğiniz zaman silme hakkına sahipsiniz. Veri silme talebinizi bizimle iletişime geçerek veya uygulama ayarlarındaki \"Hesabı Sil\" seçeneğini kullanarak iletebilirsiniz. Silme işlemi tamamlandığında, hesapla ilgili tüm veriler sunucularımızdan kaldırılacaktır.</string>
     <string name="privacy_bullet_device_id">Cihaz Kimliği: Cihazınızda yerel olarak saklanan, rastgele oluşturulmuş benzersiz bir tanımlayıcı (UUID). Bu, gerçek kimliğinizi takip etmeden tercihlerinizi senkronize etmemizi sağlar.</string>
-    <string name="privacy_bullet_email">E-posta yoluyla: jks.create@gmail.com</string>
+    <string name="privacy_bullet_email">E-posta yoluyla: support@librefind.net</string>
     <string name="privacy_bullet_improve_service">Hizmetimizi Geliştirmek İçin: Gönderdiğiniz bilgiler, açık kaynak uygulama alternatiflerine ihtiyaç duyan kapalı kaynaklı uygulamaları belirlememize yardımcı olur.</string>
     <string name="privacy_bullet_password">Parola: Kimlik doğrulama sağlayıcımız tarafından güvenli bir şekilde şifrelenmiştir. Parolanıza asla açık metin haline erişimimiz olmaz.</string>
     <string name="privacy_bullet_provide_service">Hizmeti Sağlamak İçin: \"Egemenlik Puanınızı\" hesaplamak ve tercihlerinizi cihazlar arasında senkronize etmek.</string>

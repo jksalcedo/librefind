@@ -15,15 +15,17 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.res.stringResource
 import com.jksalcedo.librefind.R
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -31,6 +33,7 @@ import com.jksalcedo.librefind.R
 fun PrivacyPolicyScreen(
     onBackClick: () -> Unit
 ) {
+    val uriHandler = LocalUriHandler.current
     Scaffold(
         topBar = {
             TopAppBar(
@@ -176,7 +179,12 @@ fun PrivacyPolicyScreen(
             )
             Spacer(modifier = Modifier.height(8.dp))
             BulletPoint(stringResource(R.string.privacy_bullet_email))
-            
+
+            Spacer(modifier = Modifier.height(16.dp))
+            TextButton(onClick = { uriHandler.openUri("https://librefind.net/privacy") }) {
+                Text(stringResource(R.string.privacy_view_online))
+            }
+
             Spacer(modifier = Modifier.height(32.dp))
         }
     }

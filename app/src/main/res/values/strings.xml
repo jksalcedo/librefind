@@ -256,7 +256,8 @@
     <string name="privacy_section_7_desc">We may update this Privacy Policy from time to time. We will notify you of any changes by updating the \"Last updated\" date at the top of this policy. You are advised to review this Privacy Policy periodically for any changes.</string>
     <string name="privacy_section_8">8. Contact Us</string>
     <string name="privacy_section_8_desc">If you have any questions about this Privacy Policy, please contact us:</string>
-    <string name="privacy_bullet_email">By email: jks.create@gmail.com</string>
+    <string name="privacy_bullet_email">By email: support@librefind.net</string>
+    <string name="privacy_view_online">View privacy policy online</string>
     <!-- Alternative Detail Screen -->
     <string name="alt_detail_title_default">Details</string>
     <string name="alt_detail_open_fdroid">Open in F-Droid</string>
@@ -355,6 +356,8 @@
     <string name="settings_community_title">Community</string>
     <string name="settings_browse_pending_title">Browse Pending Submissions</string>
     <string name="settings_browse_pending_desc">Help moderate community contributions.</string>
+    <string name="settings_web_community">Community Website</string>
+    <string name="settings_web_community_desc">Review the community queue in your browser.</string>
     <string name="community_submissions_title">Community Activity</string>
     <string name="community_leaderboard_title">Top Contributors</string>
     <string name="community_submissions_empty">No pending submissions found.</string>

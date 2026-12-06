@@ -100,8 +100,12 @@ proprietary software, instantly pairing them with privacy-respecting FOSS altern
 * **Moderate Pending Queue:** Use the Community tab to peer-review pending entries before they go
   live globally.
 
-You can contribute directly within the Android client, or head over to the web version
-at [librefind-submission.web.app](https://librefind-submission.web.app/).
+You can contribute directly within the Android client, or use the web version to
+[submit an app](https://librefind.net/submit) or
+[review the community queue](https://librefind.net/community).
+
+Read our [privacy policy](https://librefind.net/privacy) for details on what data
+LibreFind collects and how it is used.
 
 ---
 

@@ -568,6 +568,12 @@ fun SettingsContent(
                     subtitle = stringResource(R.string.settings_browse_pending_desc),
                     onClick = onCommunityClick
                 )
+                HorizontalDivider(modifier = Modifier.padding(horizontal = 20.dp))
+                PreferenceItem(
+                    title = stringResource(R.string.settings_web_community),
+                    subtitle = stringResource(R.string.settings_web_community_desc),
+                    onClick = { onOpenUri("https://librefind.net/community") }
+                )
             }
 
             // Help

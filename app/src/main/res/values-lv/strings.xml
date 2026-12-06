@@ -159,7 +159,7 @@
     <string name="privacy_bullet_community">Kopienas funkcijas: Lai novērstu novērtējumu manipulācijas (spam) lietotnes ieteikumos.</string>
     <string name="privacy_bullet_deletion">Deletion: You have the right to delete your account at any time. You can request data deletion by contacting us or using the \"Delete Account\" option within the app settings. Upon deletion, all associated account data will be removed from our servers.</string>
     <string name="privacy_bullet_device_id">Device ID: A randomly generated unique identifier (UUID) stored locally on your device. This allows us to sync your preferences without tracking your real identity.</string>
-    <string name="privacy_bullet_email">Pa e-pastu: jks.create@gmail.com</string>
+    <string name="privacy_bullet_email">Pa e-pastu: support@librefind.net</string>
     <string name="privacy_bullet_improve_service">To Improve Our Service: Your submissions help us identify proprietary apps that need FOSS alternatives.</string>
     <string name="privacy_bullet_password">Password: Securely hashed by our authentication provider. We never have access to your plaintext password.</string>
     <string name="privacy_bullet_provide_service">To Provide the Service: Calculating your \"Sovereignty Score\" and syncing your preferences across devices.</string>
