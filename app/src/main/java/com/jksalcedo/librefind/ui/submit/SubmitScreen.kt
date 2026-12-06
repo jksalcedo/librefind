@@ -311,7 +311,7 @@ fun SubmitContent(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 val uriHandler = LocalUriHandler.current
-                TextButton(onClick = { uriHandler.openUri("https://github.com/librefind/librefind/wiki/How-to-Contribute") }) {
+                TextButton(onClick = { uriHandler.openUri("https://librefind.net/contributing/") }) {
                     Text(
                         stringResource(R.string.submit_contribution_guide),
                         style = MaterialTheme.typography.labelMedium

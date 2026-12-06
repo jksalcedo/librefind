@@ -151,6 +151,9 @@ You can make a massive difference to the project's health by:
 * **Translating** via [Weblate](https://hosted.weblate.org/engage/librefind/)
 * **Contributing code** via Pull Requests
 
+Read the full [contributing guide](https://librefind.net/contributing/) for submission
+requirements, review details, and development guidelines.
+
 Every single contribution counts.
 
 > [!TIP]

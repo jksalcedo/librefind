@@ -4,7 +4,8 @@ First off, thank you for considering contributing to LibreFind! It's people like
 LibreFind a great tool to discover and replace proprietary apps with FOSS alternatives.
 
 This guide covers the main ways to help, what makes a good submission, and the ground rules for
-code contributions.
+code contributions. The canonical web version is available at
+[librefind.net/contributing](https://librefind.net/contributing/).
 
 > [!TIP]
 > If possible, we kindly encourage opening issues and pull requests on our
